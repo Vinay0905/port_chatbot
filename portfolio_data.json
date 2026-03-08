@@ -1,0 +1,64 @@
+{
+    "personal_info": {
+        "name": "Naga Vinay Avvaru",
+        "title": "AI/ML Engineer & Full Stack Developer",
+        "location": "India",
+        "bio": "I build production-ready AI microservices and full-stack web applications with a focus on performance and minimalist design.",
+        "email": "[EMAIL_ADDRESS]",
+        "linkedin": "https://www.linkedin.com/in/vinay-avvaru-0905/",
+        "github": "https://github.com/Vinay0905"
+    },
+    "skills": {
+        "programming_languages": [
+            "Python",
+            "JavaScript",
+            "C++",
+            "SQL"
+        ],
+        "ai_ml": [
+            "PyTorch",
+            "Transformers",
+            "LangChain",
+            "RAG",
+            "Vector Databases (ChromaDB)"
+        ],
+        "backend": [
+            "FastAPI",
+            "Docker",
+            "REST APIs",
+            "Flask"
+        ],
+        "frontend": [
+            "React",
+            "Gatsby",
+            "Vite",
+            "Vanilla CSS"
+        ]
+    },
+    "projects": [
+        {
+            "title": "Portfolio Chatbot",
+            "description": "An AI microservice using Gemma 2B and RAG to answer questions about my career.",
+            "tech_stack": [
+                "FastAPI",
+                "Gemma-2B",
+                "ChromaDB",
+                "Docker"
+            ],
+            "github_url": "https://github.com/Vinay0905/Portfolio_chatbot"
+        }
+    ],
+    "experience": [
+        {
+            "role": "AI Microservice Developer",
+            "company": "Personal Projects",
+            "duration": "2024 - Present",
+            "responsibilities": "Developing high-performance RAG pipelines and deploying them to Hugging Face Spaces."
+        }
+    ],
+    "contact_instructions": {
+        "preferred_method": "Email or LinkedIn",
+        "hiring_status": "Open for collaborations and full-time roles",
+        "available_times": "Monday-Friday, IST Hours"
+    }
+}
